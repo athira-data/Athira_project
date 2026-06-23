@@ -1,0 +1,263 @@
+---
+title: "161.777 Practical Data Mining"
+subtitle: "Assignment 1, 2025"
+author: "ATHIRA SINDHU"
+output: html_document
+---
+
+```{r setup, echo=TRUE, warning=FALSE, message=FALSE}
+# Add any other packages you need to load here.
+library(tidyverse)
+library(ggplot2)
+library(readxl)
+library(naniar)
+library(simputation)
+library(skimr)
+library(VIM)
+library(patchwork)
+
+# Read in the data
+uksun <- read_csv("https://www.massey.ac.nz/~jcmarsha/161777/assessment/data/uksun.csv")
+woops <- read_csv("https://www.massey.ac.nz/~jcmarsha/161777/assessment/data/woops2025.csv")
+```
+
+## Exercise 1: Exploratory analysis of UK weather records
+
+### 1.1. Missing values
+The actual data is as below:
+```{r}
+uksun
+```
+To determine the missing value we use skim() function to generate a detailed summary of the uksun dataframe.
+when skimr_include_summary = FALSE is used, the summary statistics are not displayed
+```{r, skimr_include_summary = FALSE}
+uksun |> skim()
+```
+The below code helps to visualize the missing data
+```{r}
+vis_miss(uksun)
+```
+sum(is.na(.)) is used to calculate the count of evrery columns where the missing value is depicted as NA
+```{r}
+uksun |>
+  summarise(across(everything(), ~ sum(is.na(.)))) 
+```
+***From analysis it is observed that the variables sun.Durham has 159 missing points and sun.Sheffield has 1 missing point.***
+
+
+### 1.2. Mean sunshine hours
+To calculate the city with highest and lowest mean sunshine values. We have to first pivot the dataframe into long format. Then remove the prefix to get the city name. The following new table uksun_long is generated.
+
+```{r}
+# Pivot data to long format
+uksun_long <- uksun |>
+  pivot_longer(cols = starts_with("sun."), 
+               names_to = "City", 
+               values_to = "Sunshine") |>
+  mutate(City = gsub("sun.", "", City))  # Remove "sun." prefix from city names to create a new column
+uksun_long
+```
+
+
+calculate the mean after ignoring the missing values
+```{r}
+uksun_long |>
+  group_by(City) |> #grouping by the newly created city column
+  summarise(mean_sunshine = mean(Sunshine, na.rm = TRUE)) |> #na.rm = True implies that missing values are ignored
+  arrange(desc(mean_sunshine)) #sorting in descending order
+```
+***It is observed that Oxford city has the highest mean sunshine of 127.5105 units whereas Sheffield has the lowest mean sunshine of 110.7027 units.*** 
+
+### 1.3. Mean rainfall per month
+To obtain the mean rainfall per month for each cities, firstly we pivot the uksun and create a new column named City
+```{r}
+# Reshape data to long format for rainfall
+rainfall_long <- uksun |>
+  pivot_longer(cols = starts_with("rain."), 
+               names_to = "City", 
+               values_to = "rainfall") |>
+  mutate(City = gsub("rain.", "", City))  # Remove "rain." prefix from city names to create a new column
+rainfall_long
+```
+
+
+```{r}
+mean_rainfall <- rainfall_long |> #taking the rainfall_long dataframe generated above
+  group_by(City, month) |>#grouping by city as well as months
+  summarise(mean_rainfall = mean(rainfall, na.rm = TRUE), .groups = "drop") #calculating the mean rainfall, after ignoring the missing values and then dropping the grouping structure
+mean_rainfall 
+```
+***The above mean_rainfall dataframe displays the mean rainfall per month for each of the cities***
+
+### 1.4. Reproduce the graphic
+
+```{r}
+uksun_long1 <- uksun |>
+  pivot_longer(
+    cols = starts_with("rain") | starts_with("sun"),  # Select columns starting with "rain" or "sun"
+    names_to = c(".value", "City"),                   # Split column names into ".value" (Rainfall/Sunshine) and "City"
+    names_sep = "\\."                                 # Split column names at the dot (.)
+  ) |>
+  # Convert the 'month' column with month names
+  mutate(
+    month = factor(month, levels = 1:12, labels = month.abb)
+  )
+uksun_long1
+```
+
+```{r}
+rain_plot <- ggplot(uksun_long1, aes(x = month, y = rain, group = year)) + #aesthetics: x-axis = month, y-axis = rain, group lines by year
+  geom_line(color = "black", alpha = 0.2) +
+  geom_smooth(aes(group = 1, color = City), se = FALSE, size = 1.2) + #Group all data for smoothing, color by city
+  facet_wrap(~City, ncol = 1) + #separate panels for each city, arranged in one column
+  labs(y = "Monthly Rainfall", x = "Month") + #Axix labels
+  scale_color_manual(values = c("steelblue", "brown", "tan")) + #custom colors for the smoothed trend lines
+  theme_minimal() 
+rain_plot #display the rainfall plot
+```
+***Repeat the same for sunshine plot, where the y axis displays the sun value in uksun_long1 table ***
+```{r}
+sunshine_plot <- ggplot(uksun_long1, aes(x = month, y = sun, group = year)) +
+  geom_line(color = "black", alpha = 0.2) +
+  geom_smooth(aes(group = 1, color = City), se = FALSE, size = 1.2) +
+  facet_wrap(~City, ncol = 1) +
+  labs(y = "Monthly Sunshine", x = "Month") +
+  scale_color_manual(values = c("steelblue", "brown", "tan")) +
+  theme_minimal()
+sunshine_plot
+```
+***Combine the above two plots using | operator in the patchwork package. Add the necessary title and subtitles.***
+
+```{r}
+final_plot <- (rain_plot | sunshine_plot) + 
+  plot_annotation(
+    title = "It's sunny in summer, but rains all the time",
+    subtitle = "Weather in three UK cities"
+  )
+final_plot
+```
+
+## Exercise 2: Imputation of UK weather records
+
+### 2.1. Histogram of mean imputed July sunshine hours in Durham city
+***The histogram is obtained after filtering out the month and city as per requirement and then carry out the imputation. The imputed values are then plotted as seen in the below graph. ***
+
+```{r}
+july_durham <- uksun |>
+  filter(month == 7) |> # filter rows where the month is July
+  select(year, sun.Durham) |> # Select only the year and sunshine hours for Durham
+  mutate(imputed = ifelse(is.na(sun.Durham), "Imputed", "Original"), 
+         sun.Durham = replace_na(sun.Durham, mean(sun.Durham, na.rm = TRUE)))
+#a new column indicating whether the value is original or imputed where missing values are replaced with mean sunshine hours (excluding NA values)
+#code for plotting the histogram is as below:
+ggplot(july_durham, aes(x = sun.Durham, fill = imputed)) +
+  geom_histogram(binwidth = 15, color = "black") + #use bins of width 15 and black outline
+  scale_fill_manual(values = c("Original" = "steelblue", "Imputed" = "red")) + #fill colours are set as blue and red
+  labs(title = "July Sunshine Hours in Durham")
+```
+
+### 2.2. Standard deviation before and after mean imputation
+```{r}
+july_without_na <- uksun |>
+  filter(month == 7) |>
+  select(year, sun.Durham) #filtering the dataset to include only july month and Durham city
+
+# Calculating the standard deviation before imputing missing values
+sd_before <- sd(july_without_na$sun.Durham, na.rm = TRUE)
+print(paste("Standard Deviation before Imputation :",sd_before))
+
+#Carrying out mean imputation i.e., Replace missing values in sun.Durham with the mean sunshine hours (excluding NA values)
+july_without_na <- july_without_na |>
+  mutate(sun.Durham = replace_na(sun.Durham, mean(sun.Durham, na.rm = TRUE)))
+
+## Calculating the standard deviation after imputing missing value
+sd_after <- sd(july_without_na$sun.Durham, na.rm = TRUE)
+print(paste("Standard Deviation after Imputation :",sd_after))
+```
+***Higher standard deviation implies the data is more dispersed. Hence, dataset before imputation is more dispered compared to dataset after imputation which is an expected behaviour. Mean imputation helps in replacing the missing values with means that results in smoothening out extreme values or gaps in the data***
+
+### 2.3. k-Nearest neighbour imputation scatterplots
+
+#k-Nearest neighbour imputation with KNN = 5
+```{r}
+uksun_month_year <- uksun |> select(year, month) #Selecting year and month from the uksun dataset
+
+impute_uk <- uksun |> select(-year, -month) #Eliminating year and month from the dataset
+
+data_knn5 <- kNN(impute_uk, k = 5)
+data_knn5 <- bind_cols(uksun_month_year, data_knn5) |> #reattaching month and year after imputation
+  mutate(imputed = ifelse(is.na(impute_uk$sun.Durham) | is.na(impute_uk$sun.Oxford), "Imputed", "Original")) #created a new column indicating whether it is imputated or not
+
+
+#Generating scatter plot comparing sunshine hours in Durham and Oxford
+ggplot(data_knn5, aes(x = sun.Durham, y = sun.Oxford, color = imputed)) +
+  geom_point(alpha = 0.7) +
+  scale_color_manual(values = c("Original" = "black", "Imputed" = "red")) +
+  labs(title = "Durham vs. Oxford Sunshine (k = 5)",
+       x = "Durham Sunshine (Hours)",
+       y = "Oxford Sunshine (Hours)",
+       color = "Data Type") +
+  theme_minimal()
+```
+
+
+#Repeating the same with KNN = 100
+```{r}
+data_knn100 <- kNN(impute_uk, k = 100)
+data_knn100 <- bind_cols(uksun_month_year, data_knn100) |>
+  mutate(imputed = ifelse(is.na(impute_uk$sun.Durham) | is.na(impute_uk$sun.Oxford), "Imputed", "Original"))
+
+
+
+ggplot(data_knn100, aes(x = sun.Durham, y = sun.Oxford, color = imputed)) +
+  geom_point(alpha = 0.7) +
+  scale_color_manual(values = c("Original" = "black", "Imputed" = "red")) +
+  labs(title = "Durham vs. Oxford Sunshine (k = 100)",
+       x = "Durham Sunshine (Hours)",
+       y = "Oxford Sunshine (Hours)",
+       color = "Data Type") +
+  theme_minimal()
+```
+***The imputed data points (in red) appear to follow the same trend as the real data (in black) in both scatterplots which is as expected for KNN imputation.***
+***When K value is higher, it is observed that the imputed points are clustered more towards central trend with less extreme variations. kNN imputation estimates missing values using similar observations. when k = 5, The imputed values are based on a smaller set of nearest neighbors as compared to when KNN = 100. Since the real data follows a strong correlation between Durham and Oxford sunshine, the imputed values also align with this pattern.***
+
+## Exercise 3: Woops!
+***Display the woops dataset***
+```{r}
+woops
+```
+***We need to find the row ID that has the extreme value. In order to achieve the same, we use linear regression method wherein we try to fit the individual genes into linear regression model and calculate the residuals for each model. We identify the row ID that gives the maximum absolute residual. This row has the wrong data***
+
+```{r}
+
+# Fit a linear regression model
+model1 <- lm(gene3 ~ gene1 + gene2, data = woops) # Model for gene1
+model2 <- lm(gene2 ~ gene1 + gene3, data = woops) # Model for gene2
+model3 <- lm(gene3 ~ gene1 + gene2, data = woops) # Model for gene3
+
+# Calculate residuals for each model
+residuals_1 <- residuals(model1)
+residuals_2 <- residuals(model2)
+residuals_3 <- residuals(model3)
+
+#Calculate absolute residuals
+absolute_residuals <- data.frame(
+id = woops$id,
+abs_residual_gene1 = abs(residuals_1),
+abs_residual_gene2 = abs(residuals_2),
+abs_residual_gene3 = abs(residuals_3)
+)
+
+# the row with the largest absolute residual is identified
+max_residual_row <- which.max(rowSums(absolute_residuals[,
+c('abs_residual_gene1', 'abs_residual_gene2', 'abs_residual_gene3')]))
+print(paste("The row ID with incorrect data is " ,max_residual_row))
+```
+
+## Exercise 4: Reflection
+
+WRITE DOWN WHICH SOURCES OF INFORMATION YOU USED, AND REFLECT ON HOW IT WAS USED
+
+I used a variety of materials to complete this assignment. I extensively used the materials provided in the stream site including the lab materials, lecture notes with which we performed practicals. This helped me understand the approach needed for the assignment. The lab materials had example use cases similar to the ones mentioned in this assignment and hence it immensely helped me with this assignment completion as well as gaining theoretical knowledge on data mining concepts.  In addition, I referred to the official documentation of ggplot2 in https://ggplot2.tidyverse.org/ for better understanding these functions. I also engaged in discussions with my friends to explore alternative and efficient ways of achieving the same outcomes. I used ChatGPT for clarification on certain concepts. For instance, I used prompts like what is the difference between KNN and mean imputation, and  how to manipulate various display features using ggplot2. All these helped me gain more ideas about comcept.
+
+The combination of online resources, course textbook, and peer discussion helped me to better understand the concepts of data mining. Chatgpt and documentations have helped me solidify my theoretical concepts. The examples from course streams gave practical usage, solidifying the use of theoretical concepts. Overall, these materials not only helped me in completing the assignment but also gave me an improved idea about data mining at a broader level, with tools and techniques which I can use in my later work.

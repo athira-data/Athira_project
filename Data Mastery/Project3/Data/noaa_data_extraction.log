@@ -1,0 +1,527 @@
+2025-05-24 20:11:07,007 - INFO - Starting NOAA data extraction process
+2025-05-24 20:11:07,007 - INFO - Fetching station metadata to determine most recent date
+2025-05-24 20:11:09,158 - INFO - Most recent available date: 2025-05-21
+2025-05-24 20:11:09,158 - INFO - Data range: 2000-01-01 to 2025-05-21
+2025-05-24 20:11:09,160 - INFO - Processing year 2000
+2025-05-24 20:11:09,162 - INFO - Processing year 2000, offset 1
+2025-05-24 20:11:10,489 - INFO - Processing year 2000, offset 129
+2025-05-24 20:11:11,409 - INFO - No more data for year 2000
+2025-05-24 20:11:11,445 - INFO - Successfully saved 128 records to temp_2000_auckland_aero_aws_weather.csv
+2025-05-24 20:11:11,445 - INFO - Intermediate save complete for year 2000
+2025-05-24 20:11:11,445 - INFO - Processing year 2001
+2025-05-24 20:11:11,450 - INFO - Processing year 2001, offset 1
+2025-05-24 20:11:12,575 - INFO - Processing year 2001, offset 111
+2025-05-24 20:11:13,472 - INFO - No more data for year 2001
+2025-05-24 20:11:13,475 - INFO - Processing year 2002
+2025-05-24 20:11:13,475 - INFO - Processing year 2002, offset 1
+2025-05-24 20:11:15,188 - INFO - Processing year 2002, offset 344
+2025-05-24 20:11:16,222 - INFO - No more data for year 2002
+2025-05-24 20:11:16,227 - INFO - Processing year 2003
+2025-05-24 20:11:16,227 - INFO - Processing year 2003, offset 1
+2025-05-24 20:11:21,362 - INFO - Processing year 2003, offset 870
+2025-05-24 20:11:22,981 - INFO - No more data for year 2003
+2025-05-24 20:11:22,982 - INFO - Processing year 2004
+2025-05-24 20:11:22,986 - INFO - Processing year 2004, offset 1
+2025-05-24 20:11:29,430 - INFO - Processing year 2004, offset 908
+2025-05-24 20:11:30,359 - INFO - No more data for year 2004
+2025-05-24 20:11:30,359 - INFO - Processing year 2005
+2025-05-24 20:11:30,359 - INFO - Processing year 2005, offset 1
+2025-05-24 20:11:32,801 - INFO - Processing year 2005, offset 939
+2025-05-24 20:11:34,940 - INFO - No more data for year 2005
+2025-05-24 20:11:34,976 - INFO - Successfully saved 1520 records to temp_2005_auckland_aero_aws_weather.csv
+2025-05-24 20:11:34,977 - INFO - Intermediate save complete for year 2005
+2025-05-24 20:11:34,977 - INFO - Processing year 2006
+2025-05-24 20:11:34,977 - INFO - Processing year 2006, offset 1
+2025-05-24 20:11:37,510 - INFO - Processing year 2006, offset 907
+2025-05-24 20:11:38,583 - INFO - No more data for year 2006
+2025-05-24 20:11:38,583 - INFO - Processing year 2007
+2025-05-24 20:11:38,583 - INFO - Processing year 2007, offset 1
+2025-05-24 20:11:41,299 - INFO - Processing year 2007, offset 933
+2025-05-24 20:11:42,319 - INFO - No more data for year 2007
+2025-05-24 20:11:42,319 - INFO - Processing year 2008
+2025-05-24 20:11:42,319 - INFO - Processing year 2008, offset 1
+2025-05-24 20:11:44,802 - INFO - Processing year 2008, offset 929
+2025-05-24 20:11:45,905 - INFO - No more data for year 2008
+2025-05-24 20:11:45,907 - INFO - Processing year 2009
+2025-05-24 20:11:45,907 - INFO - Processing year 2009, offset 1
+2025-05-24 20:11:48,368 - INFO - Processing year 2009, offset 910
+2025-05-24 20:11:49,284 - INFO - No more data for year 2009
+2025-05-24 20:11:49,288 - INFO - Processing year 2010
+2025-05-24 20:11:49,289 - INFO - Processing year 2010, offset 1
+2025-05-24 20:11:51,441 - INFO - Processing year 2010, offset 890
+2025-05-24 20:11:52,459 - INFO - No more data for year 2010
+2025-05-24 20:11:52,519 - INFO - Successfully saved 3334 records to temp_2010_auckland_aero_aws_weather.csv
+2025-05-24 20:11:52,519 - INFO - Intermediate save complete for year 2010
+2025-05-24 20:11:52,535 - INFO - Processing year 2011
+2025-05-24 20:11:52,537 - INFO - Processing year 2011, offset 1
+2025-05-24 20:11:54,710 - INFO - Processing year 2011, offset 926
+2025-05-24 20:11:55,837 - INFO - No more data for year 2011
+2025-05-24 20:11:55,837 - INFO - Processing year 2012
+2025-05-24 20:11:55,837 - INFO - Processing year 2012, offset 1
+2025-05-24 20:12:00,811 - INFO - Processing year 2012, offset 944
+2025-05-24 20:12:01,768 - INFO - No more data for year 2012
+2025-05-24 20:12:01,770 - INFO - Processing year 2013
+2025-05-24 20:12:01,770 - INFO - Processing year 2013, offset 1
+2025-05-24 20:12:05,169 - INFO - Processing year 2013, offset 940
+2025-05-24 20:12:06,743 - INFO - No more data for year 2013
+2025-05-24 20:12:06,743 - INFO - Processing year 2014
+2025-05-24 20:12:06,750 - INFO - Processing year 2014, offset 1
+2025-05-24 20:12:38,024 - ERROR - API request failed. Status: 503, Response: <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>503 Service Unavailable</title>
+</head><body>
+<h1>Service Unavailable</h1>
+<p>The server is temporarily unable to service your
+request due to maintenance downtime or capacity
+problems. Please try again later.</p>
+<p>Additionally, a 503 Service Unavailable
+error was encountered while trying to use an ErrorDocument to handle the request.</p>
+</body></html>
+
+2025-05-24 20:12:38,024 - INFO - No more data for year 2014
+2025-05-24 20:12:38,024 - INFO - Processing year 2015
+2025-05-24 20:12:38,024 - INFO - Processing year 2015, offset 1
+2025-05-24 20:12:43,859 - INFO - Processing year 2015, offset 938
+2025-05-24 20:12:44,886 - INFO - No more data for year 2015
+2025-05-24 20:12:44,988 - INFO - Successfully saved 4781 records to temp_2015_auckland_aero_aws_weather.csv
+2025-05-24 20:12:44,989 - INFO - Intermediate save complete for year 2015
+2025-05-24 20:12:44,989 - INFO - Processing year 2016
+2025-05-24 20:12:44,993 - INFO - Processing year 2016, offset 1
+2025-05-24 20:12:47,456 - INFO - Processing year 2016, offset 937
+2025-05-24 20:12:48,368 - INFO - No more data for year 2016
+2025-05-24 20:12:48,368 - INFO - Processing year 2017
+2025-05-24 20:12:48,372 - INFO - Processing year 2017, offset 1
+2025-05-24 20:12:50,932 - INFO - Processing year 2017, offset 938
+2025-05-24 20:12:52,147 - INFO - No more data for year 2017
+2025-05-24 20:12:52,160 - INFO - Processing year 2018
+2025-05-24 20:12:52,162 - INFO - Processing year 2018, offset 1
+2025-05-24 20:12:54,717 - INFO - Processing year 2018, offset 932
+2025-05-24 20:12:56,143 - INFO - No more data for year 2018
+2025-05-24 20:12:56,146 - INFO - Processing year 2019
+2025-05-24 20:12:56,146 - INFO - Processing year 2019, offset 1
+2025-05-24 20:12:58,714 - INFO - Processing year 2019, offset 941
+2025-05-24 20:12:59,735 - INFO - No more data for year 2019
+2025-05-24 20:12:59,737 - INFO - Processing year 2020
+2025-05-24 20:12:59,739 - INFO - Processing year 2020, offset 1
+2025-05-24 20:13:01,995 - INFO - Processing year 2020, offset 960
+2025-05-24 20:13:02,996 - INFO - No more data for year 2020
+2025-05-24 20:13:03,117 - INFO - Successfully saved 6597 records to temp_2020_auckland_aero_aws_weather.csv
+2025-05-24 20:13:03,125 - INFO - Intermediate save complete for year 2020
+2025-05-24 20:13:03,125 - INFO - Processing year 2021
+2025-05-24 20:13:03,125 - INFO - Processing year 2021, offset 1
+2025-05-24 20:13:05,166 - INFO - Processing year 2021, offset 961
+2025-05-24 20:13:06,175 - INFO - No more data for year 2021
+2025-05-24 20:13:06,180 - INFO - Processing year 2022
+2025-05-24 20:13:06,183 - INFO - Processing year 2022, offset 1
+2025-05-24 20:13:08,174 - INFO - Processing year 2022, offset 971
+2025-05-24 20:13:09,249 - INFO - No more data for year 2022
+2025-05-24 20:13:09,249 - INFO - Processing year 2023
+2025-05-24 20:13:09,256 - INFO - Processing year 2023, offset 1
+2025-05-24 20:13:16,430 - INFO - Processing year 2023, offset 955
+2025-05-24 20:13:17,962 - INFO - No more data for year 2023
+2025-05-24 20:13:17,962 - INFO - Processing year 2024
+2025-05-24 20:13:17,962 - INFO - Processing year 2024, offset 1
+2025-05-24 20:13:24,325 - INFO - Processing year 2024, offset 934
+2025-05-24 20:13:25,342 - INFO - No more data for year 2024
+2025-05-24 20:13:25,349 - INFO - Processing year 2025
+2025-05-24 20:13:25,351 - INFO - Processing year 2025, offset 1
+2025-05-24 20:13:27,892 - INFO - Processing year 2025, offset 389
+2025-05-24 20:13:28,912 - INFO - No more data for year 2025
+2025-05-24 20:13:29,070 - INFO - Successfully saved 8181 records to temp_2025_auckland_aero_aws_weather.csv
+2025-05-24 20:13:29,070 - INFO - Intermediate save complete for year 2025
+2025-05-24 20:13:29,271 - INFO - Successfully saved 8181 records to auckland_aero_aws_weather.csv
+2025-05-24 20:13:29,271 - INFO - Data extraction and saving completed successfully
+2025-05-24 20:19:31,098 - INFO - Starting NOAA data extraction process
+2025-05-24 20:19:31,098 - INFO - Fetching station metadata to determine most recent date
+2025-05-24 20:19:32,563 - INFO - Most recent available date: 2025-05-21
+2025-05-24 20:19:32,563 - INFO - Data range: 2000-01-01 to 2025-05-21
+2025-05-24 20:19:32,563 - INFO - Processing year 2000
+2025-05-24 20:19:32,570 - INFO - Processing year 2000, offset 1
+2025-05-24 20:19:33,959 - INFO - Processing year 2000, offset 129
+2025-05-24 20:19:35,094 - INFO - No more data for year 2000
+2025-05-24 20:19:35,098 - INFO - Processing year 2001
+2025-05-24 20:19:35,098 - INFO - Processing year 2001, offset 1
+2025-05-24 20:19:36,245 - INFO - Processing year 2001, offset 111
+2025-05-24 20:19:37,139 - INFO - No more data for year 2001
+2025-05-24 20:19:37,149 - INFO - Processing year 2002
+2025-05-24 20:19:37,149 - INFO - Processing year 2002, offset 1
+2025-05-24 20:19:38,376 - INFO - Processing year 2002, offset 344
+2025-05-24 20:19:39,363 - INFO - No more data for year 2002
+2025-05-24 20:19:39,363 - INFO - Processing year 2003
+2025-05-24 20:19:39,367 - INFO - Processing year 2003, offset 1
+2025-05-24 20:19:41,238 - INFO - Processing year 2003, offset 870
+2025-05-24 20:19:42,159 - INFO - No more data for year 2003
+2025-05-24 20:19:42,164 - INFO - Processing year 2004
+2025-05-24 20:19:42,167 - INFO - Processing year 2004, offset 1
+2025-05-24 20:19:44,035 - INFO - Processing year 2004, offset 908
+2025-05-24 20:19:45,124 - INFO - No more data for year 2004
+2025-05-24 20:19:45,124 - INFO - Processing year 2005
+2025-05-24 20:19:45,124 - INFO - Processing year 2005, offset 1
+2025-05-24 20:19:47,073 - INFO - Processing year 2005, offset 939
+2025-05-24 20:19:48,108 - INFO - No more data for year 2005
+2025-05-24 20:19:48,108 - INFO - Processing year 2006
+2025-05-24 20:19:48,108 - INFO - Processing year 2006, offset 1
+2025-05-24 20:19:53,421 - INFO - Processing year 2006, offset 907
+2025-05-24 20:19:54,963 - INFO - No more data for year 2006
+2025-05-24 20:19:54,963 - INFO - Processing year 2007
+2025-05-24 20:19:54,963 - INFO - Processing year 2007, offset 1
+2025-05-24 20:19:57,213 - INFO - Processing year 2007, offset 933
+2025-05-24 20:19:58,130 - INFO - No more data for year 2007
+2025-05-24 20:19:58,130 - INFO - Processing year 2008
+2025-05-24 20:19:58,136 - INFO - Processing year 2008, offset 1
+2025-05-24 20:20:03,680 - INFO - Processing year 2008, offset 929
+2025-05-24 20:20:04,993 - INFO - No more data for year 2008
+2025-05-24 20:20:04,993 - INFO - Processing year 2009
+2025-05-24 20:20:05,001 - INFO - Processing year 2009, offset 1
+2025-05-24 20:20:07,051 - INFO - Processing year 2009, offset 910
+2025-05-24 20:20:07,802 - INFO - No more data for year 2009
+2025-05-24 20:20:07,802 - INFO - Processing year 2010
+2025-05-24 20:20:07,816 - INFO - Processing year 2010, offset 1
+2025-05-24 20:20:09,715 - INFO - Processing year 2010, offset 890
+2025-05-24 20:20:10,724 - INFO - No more data for year 2010
+2025-05-24 20:20:10,724 - INFO - Processing year 2011
+2025-05-24 20:20:10,724 - INFO - Processing year 2011, offset 1
+2025-05-24 20:20:14,024 - INFO - Processing year 2011, offset 926
+2025-05-24 20:20:14,923 - INFO - No more data for year 2011
+2025-05-24 20:20:14,923 - INFO - Processing year 2012
+2025-05-24 20:20:14,923 - INFO - Processing year 2012, offset 1
+2025-05-24 20:20:16,922 - INFO - Processing year 2012, offset 944
+2025-05-24 20:20:17,905 - INFO - No more data for year 2012
+2025-05-24 20:20:17,906 - INFO - Processing year 2013
+2025-05-24 20:20:17,906 - INFO - Processing year 2013, offset 1
+2025-05-24 20:20:19,840 - INFO - Processing year 2013, offset 940
+2025-05-24 20:20:20,768 - INFO - No more data for year 2013
+2025-05-24 20:20:20,771 - INFO - Processing year 2014
+2025-05-24 20:20:20,773 - INFO - Processing year 2014, offset 1
+2025-05-24 20:20:22,821 - INFO - Processing year 2014, offset 923
+2025-05-24 20:20:29,166 - INFO - No more data for year 2014
+2025-05-24 20:20:29,168 - INFO - Processing year 2015
+2025-05-24 20:20:29,168 - INFO - Processing year 2015, offset 1
+2025-05-24 20:20:31,090 - INFO - Processing year 2015, offset 938
+2025-05-24 20:20:32,023 - INFO - No more data for year 2015
+2025-05-24 20:20:32,023 - INFO - Processing year 2016
+2025-05-24 20:20:32,027 - INFO - Processing year 2016, offset 1
+2025-05-24 20:20:34,195 - INFO - Processing year 2016, offset 937
+2025-05-24 20:20:35,402 - INFO - No more data for year 2016
+2025-05-24 20:20:35,407 - INFO - Processing year 2017
+2025-05-24 20:20:35,410 - INFO - Processing year 2017, offset 1
+2025-05-24 20:21:06,430 - ERROR - API request failed. Status: 503, Response: <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>503 Service Unavailable</title>
+</head><body>
+<h1>Service Unavailable</h1>
+<p>The server is temporarily unable to service your
+request due to maintenance downtime or capacity
+problems. Please try again later.</p>
+<p>Additionally, a 503 Service Unavailable
+error was encountered while trying to use an ErrorDocument to handle the request.</p>
+</body></html>
+
+2025-05-24 20:21:06,430 - INFO - No more data for year 2017
+2025-05-24 20:21:06,435 - INFO - Processing year 2018
+2025-05-24 20:21:06,435 - INFO - Processing year 2018, offset 1
+2025-05-24 20:21:08,183 - INFO - Processing year 2018, offset 932
+2025-05-24 20:21:09,204 - INFO - No more data for year 2018
+2025-05-24 20:21:09,204 - INFO - Processing year 2019
+2025-05-24 20:21:09,205 - INFO - Processing year 2019, offset 1
+2025-05-24 20:21:11,247 - INFO - Processing year 2019, offset 941
+2025-05-24 20:21:12,165 - INFO - No more data for year 2019
+2025-05-24 20:21:12,166 - INFO - Processing year 2020
+2025-05-24 20:21:12,166 - INFO - Processing year 2020, offset 1
+2025-05-24 20:21:13,698 - INFO - Processing year 2020, offset 960
+2025-05-24 20:21:44,501 - ERROR - API request failed. Status: 503, Response: <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>503 Service Unavailable</title>
+</head><body>
+<h1>Service Unavailable</h1>
+<p>The server is temporarily unable to service your
+request due to maintenance downtime or capacity
+problems. Please try again later.</p>
+<p>Additionally, a 503 Service Unavailable
+error was encountered while trying to use an ErrorDocument to handle the request.</p>
+</body></html>
+
+2025-05-24 20:21:44,501 - INFO - No more data for year 2020
+2025-05-24 20:21:44,505 - INFO - Processing year 2021
+2025-05-24 20:21:44,506 - INFO - Processing year 2021, offset 1
+2025-05-24 20:21:46,429 - INFO - Processing year 2021, offset 961
+2025-05-24 20:21:47,347 - INFO - No more data for year 2021
+2025-05-24 20:21:47,350 - INFO - Processing year 2022
+2025-05-24 20:21:47,351 - INFO - Processing year 2022, offset 1
+2025-05-24 20:21:48,905 - INFO - Processing year 2022, offset 971
+2025-05-24 20:21:49,746 - INFO - No more data for year 2022
+2025-05-24 20:21:49,746 - INFO - Processing year 2023
+2025-05-24 20:21:49,747 - INFO - Processing year 2023, offset 1
+2025-05-24 20:21:51,694 - INFO - Processing year 2023, offset 955
+2025-05-24 20:21:52,713 - INFO - No more data for year 2023
+2025-05-24 20:21:52,718 - INFO - Processing year 2024
+2025-05-24 20:21:52,718 - INFO - Processing year 2024, offset 1
+2025-05-24 20:21:54,772 - INFO - Processing year 2024, offset 934
+2025-05-24 20:21:55,582 - INFO - No more data for year 2024
+2025-05-24 20:21:55,584 - INFO - Processing year 2025
+2025-05-24 20:21:55,584 - INFO - Processing year 2025, offset 1
+2025-05-24 20:21:57,117 - INFO - Processing year 2025, offset 389
+2025-05-24 20:21:58,032 - INFO - No more data for year 2025
+2025-05-24 20:21:58,178 - INFO - Successfully saved 8178 records to auckland_aero_aws_weather.csv
+2025-05-24 20:43:28,172 - INFO - Starting NOAA data extraction process
+2025-05-24 20:43:28,172 - INFO - Fetching station metadata to determine most recent date
+2025-05-24 20:43:29,499 - INFO - Most recent available date: 2025-05-21
+2025-05-24 20:43:29,499 - INFO - Data range: 2000-01-01 to 2025-05-21
+2025-05-24 20:43:29,499 - INFO - Processing year 2000
+2025-05-24 20:43:29,499 - INFO - Processing year 2000, offset 1
+2025-05-24 20:43:31,073 - INFO - Processing year 2000, offset 129
+2025-05-24 20:43:32,154 - INFO - No more data for year 2000
+2025-05-24 20:43:32,154 - INFO - Processing year 2001
+2025-05-24 20:43:32,154 - INFO - Processing year 2001, offset 1
+2025-05-24 20:43:34,094 - INFO - Processing year 2001, offset 111
+2025-05-24 20:43:35,535 - INFO - No more data for year 2001
+2025-05-24 20:43:35,535 - INFO - Processing year 2002
+2025-05-24 20:43:35,535 - INFO - Processing year 2002, offset 1
+2025-05-24 20:43:37,601 - INFO - Processing year 2002, offset 344
+2025-05-24 20:43:38,907 - INFO - No more data for year 2002
+2025-05-24 20:43:38,907 - INFO - Processing year 2003
+2025-05-24 20:43:38,907 - INFO - Processing year 2003, offset 1
+2025-05-24 20:43:41,068 - INFO - Processing year 2003, offset 870
+2025-05-24 20:43:42,297 - INFO - No more data for year 2003
+2025-05-24 20:43:42,297 - INFO - Processing year 2004
+2025-05-24 20:43:42,297 - INFO - Processing year 2004, offset 1
+2025-05-24 20:43:44,750 - INFO - Processing year 2004, offset 908
+2025-05-24 20:43:45,972 - INFO - No more data for year 2004
+2025-05-24 20:43:45,983 - INFO - Processing year 2005
+2025-05-24 20:43:45,983 - INFO - Processing year 2005, offset 1
+2025-05-24 20:43:48,458 - INFO - Processing year 2005, offset 939
+2025-05-24 20:43:49,461 - INFO - No more data for year 2005
+2025-05-24 20:43:49,461 - INFO - Processing year 2006
+2025-05-24 20:43:49,461 - INFO - Processing year 2006, offset 1
+2025-05-24 20:43:51,718 - INFO - Processing year 2006, offset 907
+2025-05-24 20:43:52,942 - INFO - No more data for year 2006
+2025-05-24 20:43:52,942 - INFO - Processing year 2007
+2025-05-24 20:43:52,942 - INFO - Processing year 2007, offset 1
+2025-05-24 20:44:03,994 - INFO - Processing year 2007, offset 933
+2025-05-24 20:44:05,540 - INFO - No more data for year 2007
+2025-05-24 20:44:05,540 - INFO - Processing year 2008
+2025-05-24 20:44:05,540 - INFO - Processing year 2008, offset 1
+2025-05-24 20:44:08,508 - INFO - Processing year 2008, offset 929
+2025-05-24 20:44:11,086 - INFO - No more data for year 2008
+2025-05-24 20:44:11,086 - INFO - Processing year 2009
+2025-05-24 20:44:11,091 - INFO - Processing year 2009, offset 1
+2025-05-24 20:44:13,728 - INFO - Processing year 2009, offset 910
+2025-05-24 20:44:15,060 - INFO - No more data for year 2009
+2025-05-24 20:44:15,061 - INFO - Processing year 2010
+2025-05-24 20:44:15,061 - INFO - Processing year 2010, offset 1
+2025-05-24 20:44:17,130 - INFO - Processing year 2010, offset 890
+2025-05-24 20:44:19,876 - INFO - No more data for year 2010
+2025-05-24 20:44:19,876 - INFO - Processing year 2011
+2025-05-24 20:44:19,876 - INFO - Processing year 2011, offset 1
+2025-05-24 20:44:22,136 - INFO - Processing year 2011, offset 926
+2025-05-24 20:44:54,689 - ERROR - API request failed. Status: 503, Response: <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>503 Service Unavailable</title>
+</head><body>
+<h1>Service Unavailable</h1>
+<p>The server is temporarily unable to service your
+request due to maintenance downtime or capacity
+problems. Please try again later.</p>
+<p>Additionally, a 503 Service Unavailable
+error was encountered while trying to use an ErrorDocument to handle the request.</p>
+</body></html>
+
+2025-05-24 20:44:54,690 - INFO - No more data for year 2011
+2025-05-24 20:44:54,690 - INFO - Processing year 2012
+2025-05-24 20:44:54,690 - INFO - Processing year 2012, offset 1
+2025-05-24 20:44:57,246 - INFO - Processing year 2012, offset 944
+2025-05-24 20:44:58,678 - INFO - No more data for year 2012
+2025-05-24 20:44:58,678 - INFO - Processing year 2013
+2025-05-24 20:44:58,678 - INFO - Processing year 2013, offset 1
+2025-05-24 20:45:01,751 - INFO - Processing year 2013, offset 940
+2025-05-24 20:45:03,070 - INFO - No more data for year 2013
+2025-05-24 20:45:03,070 - INFO - Processing year 2014
+2025-05-24 20:45:03,070 - INFO - Processing year 2014, offset 1
+2025-05-24 20:45:05,561 - INFO - Processing year 2014, offset 923
+2025-05-24 20:45:06,880 - INFO - No more data for year 2014
+2025-05-24 20:45:06,881 - INFO - Processing year 2015
+2025-05-24 20:45:06,881 - INFO - Processing year 2015, offset 1
+2025-05-24 20:45:09,331 - INFO - Processing year 2015, offset 938
+2025-05-24 20:45:10,255 - INFO - No more data for year 2015
+2025-05-24 20:45:10,256 - INFO - Processing year 2016
+2025-05-24 20:45:10,256 - INFO - Processing year 2016, offset 1
+2025-05-24 20:45:12,822 - INFO - Processing year 2016, offset 937
+2025-05-24 20:45:14,250 - INFO - No more data for year 2016
+2025-05-24 20:45:14,250 - INFO - Processing year 2017
+2025-05-24 20:45:14,250 - INFO - Processing year 2017, offset 1
+2025-05-24 20:45:16,811 - INFO - Processing year 2017, offset 938
+2025-05-24 20:45:18,244 - INFO - No more data for year 2017
+2025-05-24 20:45:18,244 - INFO - Processing year 2018
+2025-05-24 20:45:18,244 - INFO - Processing year 2018, offset 1
+2025-05-24 20:45:21,114 - INFO - Processing year 2018, offset 932
+2025-05-24 20:45:22,443 - INFO - No more data for year 2018
+2025-05-24 20:45:22,443 - INFO - Processing year 2019
+2025-05-24 20:45:22,444 - INFO - Processing year 2019, offset 1
+2025-05-24 20:45:25,107 - INFO - Processing year 2019, offset 941
+2025-05-24 20:45:26,436 - INFO - No more data for year 2019
+2025-05-24 20:45:26,436 - INFO - Processing year 2020
+2025-05-24 20:45:26,436 - INFO - Processing year 2020, offset 1
+2025-05-24 20:45:28,791 - INFO - Processing year 2020, offset 960
+2025-05-24 20:45:29,720 - INFO - No more data for year 2020
+2025-05-24 20:45:29,720 - INFO - Processing year 2021
+2025-05-24 20:45:29,721 - INFO - Processing year 2021, offset 1
+2025-05-24 20:45:32,174 - INFO - Processing year 2021, offset 961
+2025-05-24 20:45:33,604 - INFO - No more data for year 2021
+2025-05-24 20:45:33,604 - INFO - Processing year 2022
+2025-05-24 20:45:33,604 - INFO - Processing year 2022, offset 1
+2025-05-24 20:45:36,478 - INFO - Processing year 2022, offset 971
+2025-05-24 20:45:37,825 - INFO - No more data for year 2022
+2025-05-24 20:45:37,827 - INFO - Processing year 2023
+2025-05-24 20:45:37,827 - INFO - Processing year 2023, offset 1
+2025-05-24 20:45:40,364 - INFO - Processing year 2023, offset 955
+2025-05-24 20:45:41,277 - INFO - No more data for year 2023
+2025-05-24 20:45:41,277 - INFO - Processing year 2024
+2025-05-24 20:45:41,277 - INFO - Processing year 2024, offset 1
+2025-05-24 20:45:43,720 - INFO - Processing year 2024, offset 934
+2025-05-24 20:45:44,657 - INFO - No more data for year 2024
+2025-05-24 20:45:44,657 - INFO - Processing year 2025
+2025-05-24 20:45:44,657 - INFO - Processing year 2025, offset 1
+2025-05-24 20:45:46,599 - INFO - Processing year 2025, offset 389
+2025-05-24 20:45:48,036 - INFO - No more data for year 2025
+2025-05-24 20:45:48,195 - INFO - Successfully saved 8542 records to auckland_aero_aws_weather.csv
+2025-05-24 22:45:03,552 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-05-24 22:45:03,559 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-05-29 20:09:30,625 - INFO - Starting NOAA data extraction process
+2025-05-29 20:09:30,625 - INFO - Fetching station metadata to determine most recent date
+2025-05-29 20:11:03,294 - INFO - Starting NOAA data extraction process
+2025-05-29 20:11:03,294 - INFO - Fetching station metadata to determine most recent date
+2025-05-29 20:12:19,669 - INFO - Starting NOAA data extraction process
+2025-05-29 20:12:19,669 - INFO - Fetching station metadata to determine most recent date
+2025-05-29 20:13:45,192 - INFO - Starting NOAA data extraction process
+2025-05-29 20:13:45,193 - INFO - Fetching station metadata to determine most recent date
+2025-05-29 20:13:46,152 - INFO - Most recent available date: 2025-05-25
+2025-05-29 20:13:46,152 - INFO - Data range: 2000-01-01 to 2025-05-25
+2025-05-29 20:13:46,152 - INFO - Processing year 2000
+2025-05-29 20:13:46,152 - INFO - Processing year 2000, offset 1
+2025-05-29 20:13:47,583 - INFO - Processing year 2000, offset 129
+2025-05-29 20:13:48,616 - INFO - No more data for year 2000
+2025-05-29 20:13:48,616 - INFO - Processing year 2001
+2025-05-29 20:13:48,616 - INFO - Processing year 2001, offset 1
+2025-05-29 20:13:50,344 - INFO - Processing year 2001, offset 111
+2025-05-29 20:13:51,581 - INFO - No more data for year 2001
+2025-05-29 20:13:51,581 - INFO - Processing year 2002
+2025-05-29 20:13:51,581 - INFO - Processing year 2002, offset 1
+2025-05-29 20:13:53,741 - INFO - Processing year 2002, offset 344
+2025-05-29 20:13:54,854 - INFO - No more data for year 2002
+2025-05-29 20:13:54,854 - INFO - Processing year 2003
+2025-05-29 20:13:54,854 - INFO - Processing year 2003, offset 1
+2025-05-29 20:13:56,912 - INFO - Processing year 2003, offset 870
+2025-05-29 20:13:57,926 - INFO - No more data for year 2003
+2025-05-29 20:13:57,927 - INFO - Processing year 2004
+2025-05-29 20:13:57,927 - INFO - Processing year 2004, offset 1
+2025-05-29 20:14:00,420 - INFO - Processing year 2004, offset 908
+2025-05-29 20:14:01,306 - INFO - No more data for year 2004
+2025-05-29 20:14:01,306 - INFO - Processing year 2005
+2025-05-29 20:14:01,306 - INFO - Processing year 2005, offset 1
+2025-05-29 20:14:03,764 - INFO - Processing year 2005, offset 939
+2025-05-29 20:14:05,209 - INFO - No more data for year 2005
+2025-05-29 20:14:05,209 - INFO - Processing year 2006
+2025-05-29 20:14:05,210 - INFO - Processing year 2006, offset 1
+2025-05-29 20:14:08,069 - INFO - Processing year 2006, offset 907
+2025-05-29 20:14:09,091 - INFO - No more data for year 2006
+2025-05-29 20:14:09,091 - INFO - Processing year 2007
+2025-05-29 20:14:09,092 - INFO - Processing year 2007, offset 1
+2025-05-29 20:14:11,649 - INFO - Processing year 2007, offset 933
+2025-05-29 20:14:12,678 - INFO - No more data for year 2007
+2025-05-29 20:14:12,679 - INFO - Processing year 2008
+2025-05-29 20:14:12,679 - INFO - Processing year 2008, offset 1
+2025-05-29 20:14:16,671 - INFO - Processing year 2008, offset 929
+2025-05-29 20:14:17,688 - INFO - No more data for year 2008
+2025-05-29 20:14:17,689 - INFO - Processing year 2009
+2025-05-29 20:14:17,689 - INFO - Processing year 2009, offset 1
+2025-05-29 20:14:20,170 - INFO - Processing year 2009, offset 910
+2025-05-29 20:14:21,171 - INFO - No more data for year 2009
+2025-05-29 20:14:21,171 - INFO - Processing year 2010
+2025-05-29 20:14:21,171 - INFO - Processing year 2010, offset 1
+2025-05-29 20:14:23,837 - INFO - Processing year 2010, offset 890
+2025-05-29 20:14:24,971 - INFO - No more data for year 2010
+2025-05-29 20:14:24,972 - INFO - Processing year 2011
+2025-05-29 20:14:24,972 - INFO - Processing year 2011, offset 1
+2025-05-29 20:14:27,106 - INFO - Processing year 2011, offset 926
+2025-05-29 20:14:28,549 - INFO - No more data for year 2011
+2025-05-29 20:14:28,550 - INFO - Processing year 2012
+2025-05-29 20:14:28,550 - INFO - Processing year 2012, offset 1
+2025-05-29 20:14:30,793 - INFO - Processing year 2012, offset 944
+2025-05-29 20:14:31,726 - INFO - No more data for year 2012
+2025-05-29 20:14:31,726 - INFO - Processing year 2013
+2025-05-29 20:14:31,726 - INFO - Processing year 2013, offset 1
+2025-05-29 20:14:34,485 - INFO - Processing year 2013, offset 940
+2025-05-29 20:14:35,416 - INFO - No more data for year 2013
+2025-05-29 20:14:35,416 - INFO - Processing year 2014
+2025-05-29 20:14:35,416 - INFO - Processing year 2014, offset 1
+2025-05-29 20:14:37,339 - INFO - Processing year 2014, offset 923
+2025-05-29 20:15:08,274 - ERROR - API request failed. Status: 503, Response: <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>503 Service Unavailable</title>
+</head><body>
+<h1>Service Unavailable</h1>
+<p>The server is temporarily unable to service your
+request due to maintenance downtime or capacity
+problems. Please try again later.</p>
+<p>Additionally, a 503 Service Unavailable
+error was encountered while trying to use an ErrorDocument to handle the request.</p>
+</body></html>
+
+2025-05-29 20:15:08,275 - INFO - No more data for year 2014
+2025-05-29 20:15:08,275 - INFO - Processing year 2015
+2025-05-29 20:15:08,275 - INFO - Processing year 2015, offset 1
+2025-05-29 20:15:10,447 - INFO - Processing year 2015, offset 938
+2025-05-29 20:15:11,550 - INFO - No more data for year 2015
+2025-05-29 20:15:11,550 - INFO - Processing year 2016
+2025-05-29 20:15:11,551 - INFO - Processing year 2016, offset 1
+2025-05-29 20:15:13,714 - INFO - Processing year 2016, offset 937
+2025-05-29 20:15:14,826 - INFO - No more data for year 2016
+2025-05-29 20:15:14,827 - INFO - Processing year 2017
+2025-05-29 20:15:14,827 - INFO - Processing year 2017, offset 1
+2025-05-29 20:15:17,287 - INFO - Processing year 2017, offset 938
+2025-05-29 20:15:48,211 - ERROR - API request failed. Status: 503, Response: <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>503 Service Unavailable</title>
+</head><body>
+<h1>Service Unavailable</h1>
+<p>The server is temporarily unable to service your
+request due to maintenance downtime or capacity
+problems. Please try again later.</p>
+<p>Additionally, a 503 Service Unavailable
+error was encountered while trying to use an ErrorDocument to handle the request.</p>
+</body></html>
+
+2025-05-29 20:15:48,211 - INFO - No more data for year 2017
+2025-05-29 20:15:48,211 - INFO - Processing year 2018
+2025-05-29 20:15:48,211 - INFO - Processing year 2018, offset 1
+2025-05-29 20:15:50,273 - INFO - Processing year 2018, offset 932
+2025-05-29 20:15:51,695 - INFO - No more data for year 2018
+2025-05-29 20:15:51,696 - INFO - Processing year 2019
+2025-05-29 20:15:51,696 - INFO - Processing year 2019, offset 1
+2025-05-29 20:15:58,363 - INFO - Processing year 2019, offset 941
+2025-05-29 20:15:59,686 - INFO - No more data for year 2019
+2025-05-29 20:15:59,686 - INFO - Processing year 2020
+2025-05-29 20:15:59,686 - INFO - Processing year 2020, offset 1
+2025-05-29 20:16:02,150 - INFO - Processing year 2020, offset 960
+2025-05-29 20:16:03,159 - INFO - No more data for year 2020
+2025-05-29 20:16:03,160 - INFO - Processing year 2021
+2025-05-29 20:16:03,160 - INFO - Processing year 2021, offset 1
+2025-05-29 20:16:05,158 - INFO - Processing year 2021, offset 961
+2025-05-29 20:16:06,040 - INFO - No more data for year 2021
+2025-05-29 20:16:06,040 - INFO - Processing year 2022
+2025-05-29 20:16:06,040 - INFO - Processing year 2022, offset 1
+2025-05-29 20:16:08,698 - INFO - Processing year 2022, offset 971
+2025-05-29 20:16:09,616 - INFO - No more data for year 2022
+2025-05-29 20:16:09,616 - INFO - Processing year 2023
+2025-05-29 20:16:09,617 - INFO - Processing year 2023, offset 1
+2025-05-29 20:16:11,406 - INFO - Processing year 2023, offset 955
+2025-05-29 20:16:12,376 - INFO - No more data for year 2023
+2025-05-29 20:16:12,376 - INFO - Processing year 2024
+2025-05-29 20:16:12,376 - INFO - Processing year 2024, offset 1
+2025-05-29 20:16:14,594 - INFO - Processing year 2024, offset 934
+2025-05-29 20:16:15,519 - INFO - No more data for year 2024
+2025-05-29 20:16:15,520 - INFO - Processing year 2025
+2025-05-29 20:16:15,520 - INFO - Processing year 2025, offset 1
+2025-05-29 20:16:17,282 - INFO - Processing year 2025, offset 399
+2025-05-29 20:16:18,212 - INFO - No more data for year 2025
+2025-05-29 20:16:18,469 - INFO - Successfully saved 8546 records to auckland_aero_aws_weather.csv
